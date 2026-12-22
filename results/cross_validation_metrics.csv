@@ -1,0 +1,25 @@
+property,method,R2,RMSE,MAPE_percent,RMSE_interior
+viscosity,"GPR + SR, refitted constants",0.942892,0.063877,3.413828,0.049347
+viscosity,"GPR + SR, SR constants",0.942283,0.064217,3.588729,0.048028
+viscosity,SR on measurements,0.929774,0.070834,3.962618,0.053717
+viscosity,GPR,0.964052,0.05068,2.284674,0.039952
+viscosity,MLR,0.919313,0.075927,4.210047,0.059426
+viscosity,Empirical correlation,0.959055,0.054087,3.028388,0.049044
+density,"GPR + SR, refitted constants",0.988654,0.0012,0.08071,0.001189
+density,"GPR + SR, SR constants",0.989269,0.001167,0.074523,0.001187
+density,SR on measurements,0.988349,0.001216,0.084248,0.001261
+density,GPR,0.989232,0.001169,0.078449,0.001156
+density,MLR,0.967865,0.00202,0.142467,0.002069
+density,Empirical correlation,0.988629,0.001202,0.084455,0.001179
+water_activity,"GPR + SR, refitted constants",0.763463,0.008647,0.707447,0.00425
+water_activity,"GPR + SR, SR constants",0.797256,0.008005,0.606329,0.004606
+water_activity,SR on measurements,0.749701,0.008895,0.752531,0.005741
+water_activity,GPR,0.89455,0.005773,0.480609,0.004986
+water_activity,MLR,0.649173,0.01053,0.94511,0.008894
+water_activity,Empirical correlation,0.805196,0.007847,0.647847,0.0053
+heat_capacity,"GPR + SR, refitted constants",0.667611,0.085177,1.905768,0.076456
+heat_capacity,"GPR + SR, SR constants",0.625064,0.090465,2.078538,0.081157
+heat_capacity,SR on measurements,0.683809,0.083076,1.865881,0.075722
+heat_capacity,GPR,0.602257,0.093176,2.110112,0.094235
+heat_capacity,MLR,0.701669,0.080696,1.906259,0.084157
+heat_capacity,Empirical correlation,0.689633,0.082307,1.849606,0.078042

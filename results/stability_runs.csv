@@ -1,0 +1,641 @@
+property,electrolyte,N_s,synthetic_targets,seed,expression_structure,complexity
+viscosity,E1,150,posterior mean,0,c + (c + c/tau)*(c + log(x))/tau,12
+viscosity,E2,150,posterior mean,0,c + (c + x)*(c + c/tau)/tau**2,13
+viscosity,E1,150,posterior mean,1,c + c/tau,5
+viscosity,E2,150,posterior mean,1,c + c/tau,5
+viscosity,E1,150,posterior mean,2,c + (c + c/tau)/(tau**2*(tau + x)),13
+viscosity,E2,150,posterior mean,2,c + (c*x + c)*log(c + tau),12
+viscosity,E1,150,posterior mean,3,c + c/tau,5
+viscosity,E2,150,posterior mean,3,c + c/tau,5
+viscosity,E1,150,posterior mean,4,c + (c + c/tau)/(tau + x),11
+viscosity,E2,150,posterior mean,4,c + (c + c/tau)*exp(x),8
+viscosity,E1,150,posterior mean,5,c + (c + c/tau)/(tau + exp(x)),10
+viscosity,E2,150,posterior mean,5,c + c/(tau + log(tau)),8
+viscosity,E1,150,posterior mean,6,c + (c + c/tau)/(tau**2*(tau + x)),13
+viscosity,E2,150,posterior mean,6,c + c/tau,5
+viscosity,E1,150,posterior mean,7,c + (c + c/tau)/(tau*(tau + exp(x))),12
+viscosity,E2,150,posterior mean,7,c + (c*tau + c)*exp(x),8
+viscosity,E1,150,posterior mean,8,c + (c + c/tau)/(tau*(tau + x)),11
+viscosity,E2,150,posterior mean,8,c + c/tau,5
+viscosity,E1,150,posterior mean,9,c + (c + c/tau)/(tau + x),9
+viscosity,E2,150,posterior mean,9,c + c/tau,5
+viscosity,E1,150,posterior draw,0,c + (c*tau + c)/(tau + x),9
+viscosity,E2,150,posterior draw,0,c + (c*x + c)*log(c + tau),10
+viscosity,E1,150,posterior draw,1,c + c/tau,5
+viscosity,E2,150,posterior draw,1,c + c/tau,5
+viscosity,E1,150,posterior draw,2,c + c/tau,5
+viscosity,E2,150,posterior draw,2,c + (c + c/tau)*exp(x/tau),12
+viscosity,E1,150,posterior draw,3,c + c/tau,5
+viscosity,E2,150,posterior draw,3,c + c/tau,5
+viscosity,E1,150,posterior draw,4,c + (c + c/tau)/(-tau*exp(x) + x),14
+viscosity,E2,150,posterior draw,4,c + (c + c/tau)*exp(x)/tau,12
+viscosity,E1,150,posterior draw,5,c + c/tau,5
+viscosity,E2,150,posterior draw,5,c + c/(tau + log(tau)),8
+viscosity,E1,150,posterior draw,6,c + (c + c/tau)/(tau*(x + exp(tau))),12
+viscosity,E2,150,posterior draw,6,c + (c + c/x)*log(c + tau),10
+viscosity,E1,150,posterior draw,7,c + c/tau,5
+viscosity,E2,150,posterior draw,7,c + (c + c/tau)/(2*tau - x),11
+viscosity,E1,150,posterior draw,8,c + c/tau,5
+viscosity,E2,150,posterior draw,8,c + c/tau**2,7
+viscosity,E1,150,posterior draw,9,c + c/tau,5
+viscosity,E2,150,posterior draw,9,c + c/(tau + log(tau)),8
+viscosity,E1,500,posterior mean,0,c + (c*tau + c)/(tau**2*(tau + x)),13
+viscosity,E2,500,posterior mean,0,c + (c + c/tau)/(c - x + exp(tau**2)),14
+viscosity,E1,500,posterior mean,1,c + (c + c/tau)/(tau*exp(x) + tau),14
+viscosity,E2,500,posterior mean,1,c - (c + log(tau))*(c*x + c)/tau,14
+viscosity,E1,500,posterior mean,2,c + (c + c/tau)/(tau*(c + tau*x)),14
+viscosity,E2,500,posterior mean,2,c + c/tau,5
+viscosity,E1,500,posterior mean,3,c + (c + c/tau)/(tau + x),9
+viscosity,E2,500,posterior mean,3,c + c/(tau + log(tau)),8
+viscosity,E1,500,posterior mean,4,c + (c + c/tau)/(-x + exp(tau*x)),14
+viscosity,E2,500,posterior mean,4,c + c/(tau + log(tau)),8
+viscosity,E1,500,posterior mean,5,c + (c + c/tau)/(tau*(tau*x + tau)),15
+viscosity,E2,500,posterior mean,5,c + c/tau,5
+viscosity,E1,500,posterior mean,6,c + (c + c/tau)/(tau*(tau + x)),13
+viscosity,E2,500,posterior mean,6,c + (c + x)*(c + c/tau)/tau**3,15
+viscosity,E1,500,posterior mean,7,c + (c*tau + c)/(tau + x),9
+viscosity,E2,500,posterior mean,7,c + (c + c/tau)/(2*tau**2 - x),15
+viscosity,E1,500,posterior mean,8,c + (c + c/tau)/(tau + x),9
+viscosity,E2,500,posterior mean,8,c*x + c - (c*x + c)*log(tau)/tau,12
+viscosity,E1,500,posterior mean,9,c + (c + c/tau)/(tau + x),9
+viscosity,E2,500,posterior mean,9,c + c/tau,5
+viscosity,E1,500,posterior draw,0,c + c/tau,5
+viscosity,E2,500,posterior draw,0,c + c/tau,5
+viscosity,E1,500,posterior draw,1,c + c/tau,5
+viscosity,E2,500,posterior draw,1,c + (c*tau + c)*exp(x),10
+viscosity,E1,500,posterior draw,2,c + c/tau,5
+viscosity,E2,500,posterior draw,2,c*x + c - (c*x + c)*log(tau)/tau,12
+viscosity,E1,500,posterior draw,3,c + c/tau,5
+viscosity,E2,500,posterior draw,3,c + (c + c/tau)/(c*x + tau**2),13
+viscosity,E1,500,posterior draw,4,c + (c + c/tau)/(x - exp(x)),10
+viscosity,E2,500,posterior draw,4,c + c/tau,5
+viscosity,E1,500,posterior draw,5,c + (c + c/tau)/(tau**2*(tau*x + tau)),15
+viscosity,E2,500,posterior draw,5,c*x + c - (c*x + c)*log(tau)/tau**2,14
+viscosity,E1,500,posterior draw,6,c + c/tau,5
+viscosity,E2,500,posterior draw,6,c*x + c + c*exp(-tau**2)*exp(x)*log(tau),14
+viscosity,E1,500,posterior draw,7,c + c/tau**2,7
+viscosity,E2,500,posterior draw,7,c + c/tau,5
+viscosity,E1,500,posterior draw,8,c + (c*tau + c)/(tau*(tau*x + tau)),15
+viscosity,E2,500,posterior draw,8,c + (c + x)*(c + c/tau)/tau**2,13
+viscosity,E1,500,posterior draw,9,c + (c + c/tau)/(tau**2*(tau + x)),13
+viscosity,E2,500,posterior draw,9,c + (c*x + c)*log(c + tau),10
+viscosity,E1,1500,posterior mean,0,c + (c + c/tau)/(tau + x),9
+viscosity,E2,1500,posterior mean,0,c + (c*x + c)*log(c + tau)/tau**2,14
+viscosity,E1,1500,posterior mean,1,c + (c + c/tau)/(tau**2*x + tau),15
+viscosity,E2,1500,posterior mean,1,c + c/tau,5
+viscosity,E1,1500,posterior mean,2,c + (c + c/tau)/(tau**2*x + tau),15
+viscosity,E2,1500,posterior mean,2,c + (c + x)*(c + c/tau)/tau**2,13
+viscosity,E1,1500,posterior mean,3,c + (c + c/tau)/(tau**2*x + tau),15
+viscosity,E2,1500,posterior mean,3,c + (c + c/tau)/(2*tau**2 - x),15
+viscosity,E1,1500,posterior mean,4,c + (c + c/tau)/(tau*(tau + x)),11
+viscosity,E2,1500,posterior mean,4,c + (c + c/tau)/(-x + exp(tau**3)),14
+viscosity,E1,1500,posterior mean,5,c + (c + c/tau)/(tau + x),9
+viscosity,E2,1500,posterior mean,5,c + c/tau,5
+viscosity,E1,1500,posterior mean,6,c + (c + c/tau)/(tau**2*(tau + x)),13
+viscosity,E2,1500,posterior mean,6,c + c/tau,5
+viscosity,E1,1500,posterior mean,7,c + (c*tau + c)/(tau**2*(tau + x)),15
+viscosity,E2,1500,posterior mean,7,c + c/tau,5
+viscosity,E1,1500,posterior mean,8,c + (c + c/tau)/(tau*(tau + x)),11
+viscosity,E2,1500,posterior mean,8,c + (c + c/tau)/(2*tau**3 - x),15
+viscosity,E1,1500,posterior mean,9,c + (c + c/tau)/(x - exp(x)),10
+viscosity,E2,1500,posterior mean,9,c + (c + c/tau)/(2*tau**2 - x),15
+viscosity,E1,1500,posterior draw,0,c + c/tau,5
+viscosity,E2,1500,posterior draw,0,c + (c*x + c)*log(c + tau)/tau**2,14
+viscosity,E1,1500,posterior draw,1,c + c/tau,5
+viscosity,E2,1500,posterior draw,1,c + c/tau,5
+viscosity,E1,1500,posterior draw,2,c + c/tau,5
+viscosity,E2,1500,posterior draw,2,c + c/tau,5
+viscosity,E1,1500,posterior draw,3,c + (c + c/tau)/(tau*(exp(tau) + exp(tau*x))),15
+viscosity,E2,1500,posterior draw,3,c + (c + x)*(c + c/tau)/tau**2,15
+viscosity,E1,1500,posterior draw,4,c + (c*tau + c)*(c/tau + x + exp(tau)),14
+viscosity,E2,1500,posterior draw,4,c + (c + c/tau)*exp(x),10
+viscosity,E1,1500,posterior draw,5,c + (c + c/tau)/(tau*(tau + exp(tau*x))),14
+viscosity,E2,1500,posterior draw,5,c + c/tau,5
+viscosity,E1,1500,posterior draw,6,c - (c + tau)*(c*x + c)/tau**2,15
+viscosity,E2,1500,posterior draw,6,c + (c + c/tau)/(-x + exp(tau**3)),14
+viscosity,E1,1500,posterior draw,7,c + (c + c/tau)/(tau*(tau + x)),13
+viscosity,E2,1500,posterior draw,7,c + (c + c/tau)*exp(x),10
+viscosity,E1,1500,posterior draw,8,c + (c + c/tau)/(tau*(tau + x)),11
+viscosity,E2,1500,posterior draw,8,c + c/tau,5
+viscosity,E1,1500,posterior draw,9,c + c/tau,5
+viscosity,E2,1500,posterior draw,9,c + c/(tau + log(tau)),8
+viscosity,E1,5000,posterior mean,0,c + (c*tau + c)/(tau**2*(tau + x)),15
+viscosity,E2,5000,posterior mean,0,c + (c + c/tau)*(x - exp(x/tau)/tau),14
+viscosity,E1,5000,posterior mean,1,c + (c + c/tau)/(tau*(tau + x)),13
+viscosity,E2,5000,posterior mean,1,c + c/tau,5
+viscosity,E1,5000,posterior mean,2,c + (c + c/tau)/(tau*(tau*x + tau)),15
+viscosity,E2,5000,posterior mean,2,c + (c + c/tau)/(2*tau**2 - x),15
+viscosity,E1,5000,posterior mean,3,c + (c + c/tau)/(tau + x),9
+viscosity,E2,5000,posterior mean,3,c + (c + c/tau)/(c - x),9
+viscosity,E1,5000,posterior mean,4,c + (c + c/tau)/(tau + x),9
+viscosity,E2,5000,posterior mean,4,c + (c + c/tau)/(-exp(x) + exp(tau*(c + tau))),15
+viscosity,E1,5000,posterior mean,5,c + (c + c/tau)/(tau + x),9
+viscosity,E2,5000,posterior mean,5,c + (c + x)*(c + c/tau)/tau**3,15
+viscosity,E1,5000,posterior mean,6,c + (c*tau + c)/(tau**2*(tau + x)),15
+viscosity,E2,5000,posterior mean,6,c + (c + c/tau)/(c*tau - exp(x)),12
+viscosity,E1,5000,posterior mean,7,c + (c + c/tau)/(tau + x),11
+viscosity,E2,5000,posterior mean,7,c + (c + x)*(c + c/tau)/tau**3,15
+viscosity,E1,5000,posterior mean,8,c + (c*tau + c/tau)/(tau*(tau + x)),15
+viscosity,E2,5000,posterior mean,8,c + (c*x + c)*log(c + tau),12
+viscosity,E1,5000,posterior mean,9,c + (c + c/tau)/(tau + x),9
+viscosity,E2,5000,posterior mean,9,c + (c + x)*(c + c/tau)/tau**2,15
+viscosity,E1,5000,posterior draw,0,c*log(tau) + c,4
+viscosity,E2,5000,posterior draw,0,c + c/tau,5
+viscosity,E1,5000,posterior draw,1,c + (c*tau + c)/(tau**2*(tau + x)),15
+viscosity,E2,5000,posterior draw,1,c + (c*tau + c)/(c*x + tau**3),15
+viscosity,E1,5000,posterior draw,2,c + (c*tau + c)/(tau**2*(tau*x + tau)),15
+viscosity,E2,5000,posterior draw,2,c + c/tau,5
+viscosity,E1,5000,posterior draw,3,c + c/tau,5
+viscosity,E2,5000,posterior draw,3,c + (c + c/tau)*(tau + x),9
+viscosity,E1,5000,posterior draw,4,c + (c + c/tau)/(tau**2*(tau + exp(x))),14
+viscosity,E2,5000,posterior draw,4,c + (c - x)*(c*tau + c*log(c + tau)),12
+viscosity,E1,5000,posterior draw,5,c + (c + c/tau)/(tau + x),9
+viscosity,E2,5000,posterior draw,5,c + (c + c/tau)*exp(c*x),10
+viscosity,E1,5000,posterior draw,6,c + (c + c/tau)/(tau*(x - exp(x))),12
+viscosity,E2,5000,posterior draw,6,c + (c + c/tau)*exp(-tau + x),10
+viscosity,E1,5000,posterior draw,7,c + c/tau,5
+viscosity,E2,5000,posterior draw,7,c + (c + c/tau**2)/(c*x + tau**2),15
+viscosity,E1,5000,posterior draw,8,c + (c + c/tau)/(tau + exp(x)),10
+viscosity,E2,5000,posterior draw,8,c + (c + x)*(c + c/tau)/tau**3,15
+viscosity,E1,5000,posterior draw,9,c + (c + c/tau)/(tau**2*(c + x)),13
+viscosity,E2,5000,posterior draw,9,c + (c*tau + c)*(c + x - exp(tau)),14
+density,E1,150,posterior mean,0,c*tau + c*x + c,7
+density,E2,150,posterior mean,0,c*tau + c*x + c,7
+density,E1,150,posterior mean,1,c*tau + c*x + c,7
+density,E2,150,posterior mean,1,c + (c*x + c)*exp(tau),10
+density,E1,150,posterior mean,2,c*tau + c*x + c,7
+density,E2,150,posterior mean,2,c*tau*x + c*tau + c,11
+density,E1,150,posterior mean,3,c*log((c + x)/tau) + c,8
+density,E2,150,posterior mean,3,c*x + c*exp(tau) + c,6
+density,E1,150,posterior mean,4,c*tau + c*x + c,7
+density,E2,150,posterior mean,4,c*tau + c*x + c,7
+density,E1,150,posterior mean,5,c*tau**2/x + c,7
+density,E2,150,posterior mean,5,c + (c*x + c)*exp(tau),8
+density,E1,150,posterior mean,6,c*x + c*exp(tau) + c,8
+density,E2,150,posterior mean,6,c*tau + c*x + c,7
+density,E1,150,posterior mean,7,c*tau**2*x + c*tau + c,13
+density,E2,150,posterior mean,7,c + (c*x + c)*exp(tau),10
+density,E1,150,posterior mean,8,c*log((c + x)/tau) + c,8
+density,E2,150,posterior mean,8,c*log(x/(tau - x)) + c,6
+density,E1,150,posterior mean,9,c*log((c + x)/tau) + c,8
+density,E2,150,posterior mean,9,c*tau + c*x + c,7
+density,E1,150,posterior draw,0,c*x + c*exp(tau) + c,8
+density,E2,150,posterior draw,0,c + (c*x + c)*exp(tau),10
+density,E1,150,posterior draw,1,c*tau*(c + x) + c,9
+density,E2,150,posterior draw,1,c + c/(x - exp(tau)),8
+density,E1,150,posterior draw,2,c*log((c/tau**2 + x)/tau**2) + c,14
+density,E2,150,posterior draw,2,c*x + c*exp(tau) + c,8
+density,E1,150,posterior draw,3,c*tau + c*x + c,7
+density,E2,150,posterior draw,3,c*tau + c*x + c,7
+density,E1,150,posterior draw,4,c*tau*(c - x) + c,9
+density,E2,150,posterior draw,4,c*tau*(c + log(x)) + c,8
+density,E1,150,posterior draw,5,c*x + c*exp(tau) + c,8
+density,E2,150,posterior draw,5,c*tau**2/x + c,7
+density,E1,150,posterior draw,6,c*x + c*exp(tau) + c,6
+density,E2,150,posterior draw,6,c + (c*x + c)/tau,9
+density,E1,150,posterior draw,7,c*tau*(c + exp(x)) + c,10
+density,E2,150,posterior draw,7,c*x + c*exp(tau) + c,8
+density,E1,150,posterior draw,8,c*tau*(c + x) + c,9
+density,E2,150,posterior draw,8,c*tau + c*x + c,7
+density,E1,150,posterior draw,9,c*tau + c*exp(x) + c,8
+density,E2,150,posterior draw,9,c*tau*(c - x) + c,9
+density,E1,500,posterior mean,0,c*x + c*exp(tau) + c,6
+density,E2,500,posterior mean,0,c*log((c + x)/tau) + c,8
+density,E1,500,posterior mean,1,c*tau**2*(c + x) + c,11
+density,E2,500,posterior mean,1,c*tau + c*x + c,7
+density,E1,500,posterior mean,2,c*x + c*exp(tau) + c,6
+density,E2,500,posterior mean,2,c*tau + c*x + c,7
+density,E1,500,posterior mean,3,c*tau + c*x + c,7
+density,E2,500,posterior mean,3,c + (c*x + c)*exp(tau),8
+density,E1,500,posterior mean,4,c*tau + c*x + c,7
+density,E2,500,posterior mean,4,c*x + c*exp(tau) + c,6
+density,E1,500,posterior mean,5,c*tau + c*x + c,7
+density,E2,500,posterior mean,5,c*tau*(c + x) + c,9
+density,E1,500,posterior mean,6,c*tau + c*x + c,7
+density,E2,500,posterior mean,6,c*x + c*exp(tau) + c,8
+density,E1,500,posterior mean,7,c*tau**2*(c + x) + c,11
+density,E2,500,posterior mean,7,c*tau*(c - x) + c,9
+density,E1,500,posterior mean,8,c + (c*x + c)*exp(tau),10
+density,E2,500,posterior mean,8,c*x + c*exp(tau) + c,8
+density,E1,500,posterior mean,9,c*tau*(c + x) + c,9
+density,E2,500,posterior mean,9,c*tau + c*x + c,9
+density,E1,500,posterior draw,0,c*tau*log(x) + c + c/tau,12
+density,E2,500,posterior draw,0,c + (c*x + c)*exp(tau),8
+density,E1,500,posterior draw,1,c*tau + c*x + c,7
+density,E2,500,posterior draw,1,c*x + c*log(c - tau) + c,8
+density,E1,500,posterior draw,2,c*tau + c*x + c,7
+density,E2,500,posterior draw,2,c*tau + c*x + c,7
+density,E1,500,posterior draw,3,c*tau + c*x + c,7
+density,E2,500,posterior draw,3,c*tau*(x - exp(tau)) + c,10
+density,E1,500,posterior draw,4,c*tau + c*x + c,7
+density,E2,500,posterior draw,4,c + (c*x + c)/tau,9
+density,E1,500,posterior draw,5,c + (c*tau + c)*exp(-x),10
+density,E2,500,posterior draw,5,c + (c*x + c)*exp(tau),8
+density,E1,500,posterior draw,6,c*tau + c*x + c,7
+density,E2,500,posterior draw,6,c*tau*(c + x) + c,9
+density,E1,500,posterior draw,7,c*tau + c*x + c,9
+density,E2,500,posterior draw,7,c + (c*x + c)*exp(tau),8
+density,E1,500,posterior draw,8,c*tau + c*exp(x) + c,8
+density,E2,500,posterior draw,8,c*x + c*exp(tau) + c,8
+density,E1,500,posterior draw,9,c*x + c + c/tau,9
+density,E2,500,posterior draw,9,c*tau + c*x + c,9
+density,E1,1500,posterior mean,0,c*tau + c*x + c,7
+density,E2,1500,posterior mean,0,c*tau + c*x + c,7
+density,E1,1500,posterior mean,1,c*tau + c*x + c,7
+density,E2,1500,posterior mean,1,c*tau*(c + x) + c,9
+density,E1,1500,posterior mean,2,c*tau + c*x + c,7
+density,E2,1500,posterior mean,2,c*x + c*exp(tau) + c,8
+density,E1,1500,posterior mean,3,c*x + c*exp(tau) + c,6
+density,E2,1500,posterior mean,3,c*x + c*log(c - tau) + c,8
+density,E1,1500,posterior mean,4,c*tau + c*x + c,7
+density,E2,1500,posterior mean,4,c*x + c*exp(tau) + c,6
+density,E1,1500,posterior mean,5,c*tau + c*x + c,7
+density,E2,1500,posterior mean,5,c + (c*x + c)*exp(tau),8
+density,E1,1500,posterior mean,6,c*tau + c*x + c,7
+density,E2,1500,posterior mean,6,c*tau + c*x + c,7
+density,E1,1500,posterior mean,7,c*tau*(c + x) + c,9
+density,E2,1500,posterior mean,7,c + (c*x + c)*exp(tau),8
+density,E1,1500,posterior mean,8,c*tau + c*x + c,9
+density,E2,1500,posterior mean,8,c*tau + c*x + c,7
+density,E1,1500,posterior mean,9,c*tau + c*x + c,7
+density,E2,1500,posterior mean,9,c + (c*x + c)*exp(tau),8
+density,E1,1500,posterior draw,0,c*log(c + (c + x)/tau) + c,10
+density,E2,1500,posterior draw,0,c*x + c*exp(tau) + c,8
+density,E1,1500,posterior draw,1,c*tau + c*x + c,7
+density,E2,1500,posterior draw,1,c*tau + c*x + c,7
+density,E1,1500,posterior draw,2,c*tau*(c*tau*log(tau) + x) + c,14
+density,E2,1500,posterior draw,2,c*x + c*exp(tau) + c,8
+density,E1,1500,posterior draw,3,c*tau*(c + x) + c,9
+density,E2,1500,posterior draw,3,c*tau/(x - log(tau)) + c,8
+density,E1,1500,posterior draw,4,c*tau + c*x + c,7
+density,E2,1500,posterior draw,4,c*tau + c*x + c,9
+density,E1,1500,posterior draw,5,c + c*exp(tau**3)/(c + x),14
+density,E2,1500,posterior draw,5,c*tau*(c - tau/x) + c,11
+density,E1,1500,posterior draw,6,c*tau + c*exp(x) + c,10
+density,E2,1500,posterior draw,6,c + (c*exp(x) + c)*exp(tau),9
+density,E1,1500,posterior draw,7,c*tau + c*x + c,7
+density,E2,1500,posterior draw,7,c*x + c*exp(tau) + c,6
+density,E1,1500,posterior draw,8,c*tau + c*exp(x) + c,8
+density,E2,1500,posterior draw,8,c*tau + c*x + c,7
+density,E1,1500,posterior draw,9,c*tau + c*x + c,7
+density,E2,1500,posterior draw,9,c*tau*(c + log(x)) + c,8
+density,E1,5000,posterior mean,0,c*tau + c*x + c,7
+density,E2,5000,posterior mean,0,c*x + c*exp(tau) + c,6
+density,E1,5000,posterior mean,1,c + (c*x + c)*exp(tau),10
+density,E2,5000,posterior mean,1,c*tau*(c + x) + c,9
+density,E1,5000,posterior mean,2,c*tau + c*x + c,7
+density,E2,5000,posterior mean,2,c + (c*x + c)*exp(tau),8
+density,E1,5000,posterior mean,3,c + (c*tau*x + c)*exp(tau),12
+density,E2,5000,posterior mean,3,c*tau*(c*tau + x) + c,11
+density,E1,5000,posterior mean,4,c*tau**2*(c - x) + c,11
+density,E2,5000,posterior mean,4,c*tau*(c + x) + c*log(tau) + c,12
+density,E1,5000,posterior mean,5,c*x + c*log(tau) + c,8
+density,E2,5000,posterior mean,5,c*x + c*exp(tau) + c,6
+density,E1,5000,posterior mean,6,c*tau + c*x + c,7
+density,E2,5000,posterior mean,6,c + (c*x + c)*exp(tau),10
+density,E1,5000,posterior mean,7,c*tau + c*x + c,7
+density,E2,5000,posterior mean,7,c + (c*x + c)*exp(tau),8
+density,E1,5000,posterior mean,8,c + (c*x + c)*exp(tau),10
+density,E2,5000,posterior mean,8,c + (c*x + c)*exp(tau),8
+density,E1,5000,posterior mean,9,c*tau + c*x + c,7
+density,E2,5000,posterior mean,9,c*tau + c*x + c,7
+density,E1,5000,posterior draw,0,c + (c*x + c)*exp(tau),10
+density,E2,5000,posterior draw,0,c*tau + c*exp(c*x) + c,10
+density,E1,5000,posterior draw,1,c*tau*(-tau + x) + c*tau + c*x + c,15
+density,E2,5000,posterior draw,1,c*tau*(c + x) + c,9
+density,E1,5000,posterior draw,2,c*tau + c*x + c,7
+density,E2,5000,posterior draw,2,c*x + c*exp(tau) + c,8
+density,E1,5000,posterior draw,3,c*tau**3*x + c*tau + c,15
+density,E2,5000,posterior draw,3,c*x + c*exp(tau) + c,8
+density,E1,5000,posterior draw,4,c*tau + c*x + c,7
+density,E2,5000,posterior draw,4,c + (c*exp(x) + c)*exp(tau),9
+density,E1,5000,posterior draw,5,c*tau*(c - x) + c,9
+density,E2,5000,posterior draw,5,c*tau/x + c + c/tau,7
+density,E1,5000,posterior draw,6,c*tau + c*x + c,9
+density,E2,5000,posterior draw,6,c*x + c*exp(tau) + c,8
+density,E1,5000,posterior draw,7,c*tau + c*x + c,7
+density,E2,5000,posterior draw,7,c*x + c*exp(tau) + c,8
+density,E1,5000,posterior draw,8,c*tau**2*(c + x) + c,11
+density,E2,5000,posterior draw,8,c + (c*x + c)*exp(tau),8
+density,E1,5000,posterior draw,9,c*tau + c*x + c,7
+density,E2,5000,posterior draw,9,c*tau + c*x + c,7
+water_activity,E1,150,posterior mean,0,c + (c*exp(x) + c + c/tau)/tau**2,14
+water_activity,E2,150,posterior mean,0,c*log(x) + c + c/tau,8
+water_activity,E1,150,posterior mean,1,c*x + c - (c + c/tau)/tau,11
+water_activity,E2,150,posterior mean,1,c*x + c + c/tau,9
+water_activity,E1,150,posterior mean,2,c + (c*x + c*log(c + tau))/tau,12
+water_activity,E2,150,posterior mean,2,c*log(x) + c + c/tau,8
+water_activity,E1,150,posterior mean,3,c*log(c/tau - x) + c,8
+water_activity,E2,150,posterior mean,3,c*x + c + c/tau,9
+water_activity,E1,150,posterior mean,4,c + (c*x + c + c/tau)/tau,11
+water_activity,E2,150,posterior mean,4,c*x + c + c/tau,9
+water_activity,E1,150,posterior mean,5,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,150,posterior mean,5,c + c*exp(-x) + c/tau,10
+water_activity,E1,150,posterior mean,6,c*x + c + c/tau,7
+water_activity,E2,150,posterior mean,6,c*log(x) + c + c/tau,8
+water_activity,E1,150,posterior mean,7,c*tau + c*x + c,7
+water_activity,E2,150,posterior mean,7,c*x + c*log(tau) + c,6
+water_activity,E1,150,posterior mean,8,c + (c*x + c + c/tau**2)/tau,15
+water_activity,E2,150,posterior mean,8,c*log(x) + c + c/tau,8
+water_activity,E1,150,posterior mean,9,c + (c*x + c + c/tau)/tau**3,15
+water_activity,E2,150,posterior mean,9,c + (c*x + c)/tau,9
+water_activity,E1,150,posterior draw,0,c*x + c*log(c + tau) + c,8
+water_activity,E2,150,posterior draw,0,c + c/x + c*exp(-x)/tau,10
+water_activity,E1,150,posterior draw,1,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,150,posterior draw,1,c*x + c*log(tau) + c,6
+water_activity,E1,150,posterior draw,2,c*tau*x + c,7
+water_activity,E2,150,posterior draw,2,c*log(tau) + c,4
+water_activity,E1,150,posterior draw,3,c + c*exp(-x)/tau,8
+water_activity,E2,150,posterior draw,3,c*log(tau) + c,4
+water_activity,E1,150,posterior draw,4,c*x + c + c/tau,9
+water_activity,E2,150,posterior draw,4,c*x + c*log(c + tau) + c,12
+water_activity,E1,150,posterior draw,5,c + (c*x + c)/tau,9
+water_activity,E2,150,posterior draw,5,c*x + c*log(tau) + c,6
+water_activity,E1,150,posterior draw,6,c*tau*x + c,7
+water_activity,E2,150,posterior draw,6,c*x + c + c/tau,7
+water_activity,E1,150,posterior draw,7,c*x + c*exp(tau) + c,8
+water_activity,E2,150,posterior draw,7,c,1
+water_activity,E1,150,posterior draw,8,c*tau + c*x + c + (c + c/tau)/tau,13
+water_activity,E2,150,posterior draw,8,c*x + c + c/tau,7
+water_activity,E1,150,posterior draw,9,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,150,posterior draw,9,c,1
+water_activity,E1,500,posterior mean,0,c*x + c*exp(tau) + c,8
+water_activity,E2,500,posterior mean,0,c*log(x) + c + c/tau,8
+water_activity,E1,500,posterior mean,1,c + (c*log(x) + c + c/tau)/tau**2,14
+water_activity,E2,500,posterior mean,1,c*x + c + c/tau,9
+water_activity,E1,500,posterior mean,2,c*x + c + c/tau,9
+water_activity,E2,500,posterior mean,2,c*x + c + c/tau,9
+water_activity,E1,500,posterior mean,3,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,500,posterior mean,3,c*log(x) + c + c/tau,8
+water_activity,E1,500,posterior mean,4,c*x + c + (c + c/tau)/tau,11
+water_activity,E2,500,posterior mean,4,c*x + c + c/tau,9
+water_activity,E1,500,posterior mean,5,c + (c + c*(c + x)/tau)/tau,11
+water_activity,E2,500,posterior mean,5,c*log(x/(c + tau)) + c,8
+water_activity,E1,500,posterior mean,6,c*tau + c*x + c,7
+water_activity,E2,500,posterior mean,6,c*log(x) + c + c/tau,8
+water_activity,E1,500,posterior mean,7,c*x + c + (c + c/tau)/tau,11
+water_activity,E2,500,posterior mean,7,c*exp(x) + c + c/tau,8
+water_activity,E1,500,posterior mean,8,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,500,posterior mean,8,c*x + c + c/tau,9
+water_activity,E1,500,posterior mean,9,c*tau + c*x + c,7
+water_activity,E2,500,posterior mean,9,c*log(x) + c + c/tau,10
+water_activity,E1,500,posterior draw,0,c*x + c + c/tau,9
+water_activity,E2,500,posterior draw,0,c + (c*log(x) + c)/tau,8
+water_activity,E1,500,posterior draw,1,c + c*exp(-x)*log(c + tau) + c*x/tau,15
+water_activity,E2,500,posterior draw,1,c + (c*tau + c)*log(x),10
+water_activity,E1,500,posterior draw,2,c + (c + c/x)/tau,9
+water_activity,E2,500,posterior draw,2,c*log(tau) + c,4
+water_activity,E1,500,posterior draw,3,c*tau + c*x + c,7
+water_activity,E2,500,posterior draw,3,c*x + c*log(tau) + c,6
+water_activity,E1,500,posterior draw,4,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,500,posterior draw,4,c*x + c*log(tau) + c,6
+water_activity,E1,500,posterior draw,5,c - (c*x + c)/tau,9
+water_activity,E2,500,posterior draw,5,c*tau + c*x + c,7
+water_activity,E1,500,posterior draw,6,c*x + c*log(c + tau) + c,8
+water_activity,E2,500,posterior draw,6,c + c/tau,5
+water_activity,E1,500,posterior draw,7,c*x + c + c/tau,9
+water_activity,E2,500,posterior draw,7,c*log(x) + c*log(c + tau) + c,9
+water_activity,E1,500,posterior draw,8,c*tau*exp(tau + x) + c,8
+water_activity,E2,500,posterior draw,8,c*tau*x*exp(x) + c + c/tau,12
+water_activity,E1,500,posterior draw,9,c*x + c,3
+water_activity,E2,500,posterior draw,9,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior mean,0,c + (c*x + c + c/tau)/tau**2,13
+water_activity,E2,1500,posterior mean,0,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior mean,1,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,1500,posterior mean,1,c*x + c + c/tau,7
+water_activity,E1,1500,posterior mean,2,c + (c + c*exp(-x) + c/tau)/tau**2,14
+water_activity,E2,1500,posterior mean,2,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior mean,3,c + (c*x + c + c/tau)/tau**2,13
+water_activity,E2,1500,posterior mean,3,c*x + c + c/tau,9
+water_activity,E1,1500,posterior mean,4,c + (c*x + c + c/tau)/tau,11
+water_activity,E2,1500,posterior mean,4,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior mean,5,c*x + c*log(c + tau) + c,8
+water_activity,E2,1500,posterior mean,5,c*x + c + c/tau,9
+water_activity,E1,1500,posterior mean,6,c*x + c*log(c + tau) + c,8
+water_activity,E2,1500,posterior mean,6,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior mean,7,c*x + c*log(c + tau) + c,8
+water_activity,E2,1500,posterior mean,7,c*x + c + c/tau,9
+water_activity,E1,1500,posterior mean,8,c*tau + c*exp(tau + x) + c*log(c + tau) + c,15
+water_activity,E2,1500,posterior mean,8,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior mean,9,c + (c*x + c + c/tau)/tau**3,15
+water_activity,E2,1500,posterior mean,9,c*log(x) + c + c/tau,8
+water_activity,E1,1500,posterior draw,0,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,1500,posterior draw,0,c*x + c*log(tau) + c,6
+water_activity,E1,1500,posterior draw,1,c*log(x)*log(c + tau) + c,11
+water_activity,E2,1500,posterior draw,1,c + (c*log(x) + c)/tau,8
+water_activity,E1,1500,posterior draw,2,c + (c*tau + c*x + c)/(x*exp(-x) + log(tau)),15
+water_activity,E2,1500,posterior draw,2,c*tau*(c + log(x)) + c,8
+water_activity,E1,1500,posterior draw,3,c - (c*x + c)/tau,9
+water_activity,E2,1500,posterior draw,3,c*x + c*exp(tau) + c,8
+water_activity,E1,1500,posterior draw,4,c*log(x) + c + (c + c/tau)/tau,12
+water_activity,E2,1500,posterior draw,4,c - (c*tau + c)/x,9
+water_activity,E1,1500,posterior draw,5,c*x + c + (c + c/tau)/tau,11
+water_activity,E2,1500,posterior draw,5,c + c/tau,5
+water_activity,E1,1500,posterior draw,6,c*x + c*log(c + tau) + c,8
+water_activity,E2,1500,posterior draw,6,c*x + c*log(tau) + c,6
+water_activity,E1,1500,posterior draw,7,c + (c*x + c + c/tau)/tau**2,13
+water_activity,E2,1500,posterior draw,7,c + (c*exp(x) + c)/tau,8
+water_activity,E1,1500,posterior draw,8,c + (c*x + c + c/tau)/tau**3,15
+water_activity,E2,1500,posterior draw,8,c*x + c*log(tau) + c,6
+water_activity,E1,1500,posterior draw,9,c*x + c*log(c + tau) + c,8
+water_activity,E2,1500,posterior draw,9,c,1
+water_activity,E1,5000,posterior mean,0,c*x + c + c/tau,9
+water_activity,E2,5000,posterior mean,0,c*x + c + c/tau,7
+water_activity,E1,5000,posterior mean,1,c + (c*x + c + c/tau)/tau**2,13
+water_activity,E2,5000,posterior mean,1,c*tau + c*x + c - (c + c/tau)/tau,15
+water_activity,E1,5000,posterior mean,2,c + (c*x + c + c/tau)/tau**2,13
+water_activity,E2,5000,posterior mean,2,c*x + c + c/tau,7
+water_activity,E1,5000,posterior mean,3,c*x + c*exp(tau) + c,8
+water_activity,E2,5000,posterior mean,3,c*log(x) + c + c/tau,8
+water_activity,E1,5000,posterior mean,4,c + (c*x + c + c/tau**2)/tau,15
+water_activity,E2,5000,posterior mean,4,c*x + c + c/tau,7
+water_activity,E1,5000,posterior mean,5,c + (c*x + c + c/tau)/tau**3,15
+water_activity,E2,5000,posterior mean,5,c*x + c + c/tau,7
+water_activity,E1,5000,posterior mean,6,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,5000,posterior mean,6,c*x + c + c/tau,7
+water_activity,E1,5000,posterior mean,7,c*x + c + (c + c/tau)/tau,11
+water_activity,E2,5000,posterior mean,7,c*log(x) + c + c/tau,8
+water_activity,E1,5000,posterior mean,8,c + (c*x + c + c/tau)/tau**3,15
+water_activity,E2,5000,posterior mean,8,c*exp(tau*(c + c/tau)) + c*log(x) + c,13
+water_activity,E1,5000,posterior mean,9,c + (c*x + c + c/tau)/tau**2,13
+water_activity,E2,5000,posterior mean,9,c*x + c + c/tau,7
+water_activity,E1,5000,posterior draw,0,c*exp(tau*(tau + x)) + c,8
+water_activity,E2,5000,posterior draw,0,c + c/tau,5
+water_activity,E1,5000,posterior draw,1,c*x + c*log(c + tau) + c,8
+water_activity,E2,5000,posterior draw,1,c*x + c*log(tau) + c,6
+water_activity,E1,5000,posterior draw,2,c + (c*x + c)/tau,9
+water_activity,E2,5000,posterior draw,2,c*x*exp((c*tau + c + x)/x) + c,14
+water_activity,E1,5000,posterior draw,3,c*x + c + c/tau,9
+water_activity,E2,5000,posterior draw,3,c + (c*x + c)/tau,7
+water_activity,E1,5000,posterior draw,4,c + (c + c/x + c/tau)/tau**2,13
+water_activity,E2,5000,posterior draw,4,c + (c*x + c)/tau,7
+water_activity,E1,5000,posterior draw,5,c + (c*x + c + c/tau)/tau**3,15
+water_activity,E2,5000,posterior draw,5,c + (c*tau + c)/x,7
+water_activity,E1,5000,posterior draw,6,c + (c*x + c + c/tau)/tau,11
+water_activity,E2,5000,posterior draw,6,c + (c*tau + c)/x,7
+water_activity,E1,5000,posterior draw,7,c*tau + c*x + c,7
+water_activity,E2,5000,posterior draw,7,c + c/tau,5
+water_activity,E1,5000,posterior draw,8,c*x + c + (c + c/tau)/tau,11
+water_activity,E2,5000,posterior draw,8,c + (c*exp(x) + c)/tau,8
+water_activity,E1,5000,posterior draw,9,c*x + c + c/tau,7
+water_activity,E2,5000,posterior draw,9,c + c/tau,5
+heat_capacity,E1,150,posterior mean,0,c*exp(tau) + c,6
+heat_capacity,E2,150,posterior mean,0,c + c*log(tau)/tau,8
+heat_capacity,E1,150,posterior mean,1,c*tau + c,5
+heat_capacity,E2,150,posterior mean,1,c + c/tau,5
+heat_capacity,E1,150,posterior mean,2,c*tau + c,5
+heat_capacity,E2,150,posterior mean,2,c + c/(tau + log(tau)),8
+heat_capacity,E1,150,posterior mean,3,c*x*(c*tau*log(tau) - x) + c,12
+heat_capacity,E2,150,posterior mean,3,c + c/tau,5
+heat_capacity,E1,150,posterior mean,4,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,150,posterior mean,4,c + c/tau,5
+heat_capacity,E1,150,posterior mean,5,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,150,posterior mean,5,c + c*log(tau)/tau,8
+heat_capacity,E1,150,posterior mean,6,c + (x + 2*log(tau))*(c*tau + c),15
+heat_capacity,E2,150,posterior mean,6,c + c/tau,5
+heat_capacity,E1,150,posterior mean,7,c*exp(tau) + c,6
+heat_capacity,E2,150,posterior mean,7,c + c/tau,5
+heat_capacity,E1,150,posterior mean,8,c*exp(tau) + c,6
+heat_capacity,E2,150,posterior mean,8,c + c/tau,5
+heat_capacity,E1,150,posterior mean,9,c*exp(tau) + c,6
+heat_capacity,E2,150,posterior mean,9,c + c/tau,5
+heat_capacity,E1,150,posterior draw,0,c*log(tau) + c,4
+heat_capacity,E2,150,posterior draw,0,c + c/tau,5
+heat_capacity,E1,150,posterior draw,1,c*log(tau) + c,4
+heat_capacity,E2,150,posterior draw,1,c*log(tau) + c,2
+heat_capacity,E1,150,posterior draw,2,c*log(tau) + c,2
+heat_capacity,E2,150,posterior draw,2,c + c/tau,5
+heat_capacity,E1,150,posterior draw,3,c,1
+heat_capacity,E2,150,posterior draw,3,c + c/tau,5
+heat_capacity,E1,150,posterior draw,4,c*log(tau) + c,2
+heat_capacity,E2,150,posterior draw,4,c*log(tau) + c,2
+heat_capacity,E1,150,posterior draw,5,c + c/tau,5
+heat_capacity,E2,150,posterior draw,5,c + c/tau,5
+heat_capacity,E1,150,posterior draw,6,c*log(tau) + c,2
+heat_capacity,E2,150,posterior draw,6,c*log(tau) + c,2
+heat_capacity,E1,150,posterior draw,7,c*log(tau) + c,2
+heat_capacity,E2,150,posterior draw,7,c*log(tau) + c,4
+heat_capacity,E1,150,posterior draw,8,c*log(tau) + c,2
+heat_capacity,E2,150,posterior draw,8,c + c/tau,5
+heat_capacity,E1,150,posterior draw,9,c*tau + c,5
+heat_capacity,E2,150,posterior draw,9,c*log(tau) + c,2
+heat_capacity,E1,500,posterior mean,0,c*x*(c - exp(tau)) + c,10
+heat_capacity,E2,500,posterior mean,0,c + c*exp(-tau)/tau,8
+heat_capacity,E1,500,posterior mean,1,c + (x + exp(tau)*log(tau))*(c*tau + c),15
+heat_capacity,E2,500,posterior mean,1,c + c/tau**2,7
+heat_capacity,E1,500,posterior mean,2,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,500,posterior mean,2,c + c/tau,5
+heat_capacity,E1,500,posterior mean,3,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,500,posterior mean,3,c + c/tau,5
+heat_capacity,E1,500,posterior mean,4,c*tau*x*(c + exp(tau)) + c,12
+heat_capacity,E2,500,posterior mean,4,c + c/tau,5
+heat_capacity,E1,500,posterior mean,5,c*exp(tau) + c,6
+heat_capacity,E2,500,posterior mean,5,c + c/tau,5
+heat_capacity,E1,500,posterior mean,6,c + (x + log(tau**2))*(c*tau + c),14
+heat_capacity,E2,500,posterior mean,6,c + c/tau,5
+heat_capacity,E1,500,posterior mean,7,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,500,posterior mean,7,c + c/tau,5
+heat_capacity,E1,500,posterior mean,8,c*tau**3*x*(c + tau) + c,15
+heat_capacity,E2,500,posterior mean,8,c + c/tau,5
+heat_capacity,E1,500,posterior mean,9,c + (x + exp(tau)*log(tau))*(c*tau + c),15
+heat_capacity,E2,500,posterior mean,9,c + c/tau,5
+heat_capacity,E1,500,posterior draw,0,c*exp(tau) + c,6
+heat_capacity,E2,500,posterior draw,0,c + c/tau,5
+heat_capacity,E1,500,posterior draw,1,c*log(tau) + c,4
+heat_capacity,E2,500,posterior draw,1,c*log(tau) + c,4
+heat_capacity,E1,500,posterior draw,2,c*tau**2*x*(c + tau) + c,13
+heat_capacity,E2,500,posterior draw,2,c*log(tau) + c,2
+heat_capacity,E1,500,posterior draw,3,c*tau + c,5
+heat_capacity,E2,500,posterior draw,3,c*log(tau) + c,4
+heat_capacity,E1,500,posterior draw,4,c + (c + tau)*(c + c/x),9
+heat_capacity,E2,500,posterior draw,4,c + c/tau,5
+heat_capacity,E1,500,posterior draw,5,c*tau**2*x*(c*log(tau) - x) + c,14
+heat_capacity,E2,500,posterior draw,5,c + c/tau,5
+heat_capacity,E1,500,posterior draw,6,c*log(tau) + c,4
+heat_capacity,E2,500,posterior draw,6,c + c/tau,5
+heat_capacity,E1,500,posterior draw,7,c*tau + c,5
+heat_capacity,E2,500,posterior draw,7,c + c/tau,5
+heat_capacity,E1,500,posterior draw,8,c*exp(tau) + c,6
+heat_capacity,E2,500,posterior draw,8,c*log(tau) + c,4
+heat_capacity,E1,500,posterior draw,9,c*x*(c*log(tau) + tau) + c,12
+heat_capacity,E2,500,posterior draw,9,c*log(tau) + c,2
+heat_capacity,E1,1500,posterior mean,0,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,1500,posterior mean,0,c + c/tau,5
+heat_capacity,E1,1500,posterior mean,1,c*exp(tau) + c,6
+heat_capacity,E2,1500,posterior mean,1,c + c/(tau/log(tau) + log(tau)),11
+heat_capacity,E1,1500,posterior mean,2,c*tau + c,5
+heat_capacity,E2,1500,posterior mean,2,c + c/tau,5
+heat_capacity,E1,1500,posterior mean,3,c + (c + c/tau)*(x + exp(tau)*log(tau)),15
+heat_capacity,E2,1500,posterior mean,3,c + c/tau**2,7
+heat_capacity,E1,1500,posterior mean,4,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,1500,posterior mean,4,c + c/tau**2,7
+heat_capacity,E1,1500,posterior mean,5,c*x*(c + tau) + c,9
+heat_capacity,E2,1500,posterior mean,5,c + c/tau,5
+heat_capacity,E1,1500,posterior mean,6,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,1500,posterior mean,6,c + c*log(tau)/tau,8
+heat_capacity,E1,1500,posterior mean,7,c*exp(tau) + c,6
+heat_capacity,E2,1500,posterior mean,7,c + c/tau**2,7
+heat_capacity,E1,1500,posterior mean,8,c*exp(tau) + c,6
+heat_capacity,E2,1500,posterior mean,8,c + c/tau,5
+heat_capacity,E1,1500,posterior mean,9,c + (x + exp(tau)*log(tau))*(c*tau + c),15
+heat_capacity,E2,1500,posterior mean,9,c + c*log(tau)/tau,8
+heat_capacity,E1,1500,posterior draw,0,c*exp(tau) + c,6
+heat_capacity,E2,1500,posterior draw,0,c + c/tau,5
+heat_capacity,E1,1500,posterior draw,1,c*exp(tau) + c,4
+heat_capacity,E2,1500,posterior draw,1,c + c/tau,5
+heat_capacity,E1,1500,posterior draw,2,c*log(tau) + c,2
+heat_capacity,E2,1500,posterior draw,2,c*log(tau) + c,4
+heat_capacity,E1,1500,posterior draw,3,c + c*x*(c*x*log(tau) - tau)/tau,14
+heat_capacity,E2,1500,posterior draw,3,c + c/tau,5
+heat_capacity,E1,1500,posterior draw,4,c*log(tau) + c,2
+heat_capacity,E2,1500,posterior draw,4,c*log(tau) + c,2
+heat_capacity,E1,1500,posterior draw,5,c*log(tau) + c,2
+heat_capacity,E2,1500,posterior draw,5,c + c/tau,5
+heat_capacity,E1,1500,posterior draw,6,c*tau*x*(c + tau) + c,9
+heat_capacity,E2,1500,posterior draw,6,c + c/tau,5
+heat_capacity,E1,1500,posterior draw,7,c*exp(tau) + c,6
+heat_capacity,E2,1500,posterior draw,7,c*log(tau) + c,2
+heat_capacity,E1,1500,posterior draw,8,c + (c*tau + c)*exp(x),8
+heat_capacity,E2,1500,posterior draw,8,c + c/tau,5
+heat_capacity,E1,1500,posterior draw,9,c*log(tau) + c,4
+heat_capacity,E2,1500,posterior draw,9,c + c/tau,5
+heat_capacity,E1,5000,posterior mean,0,c*tau + c,3
+heat_capacity,E2,5000,posterior mean,0,c + c/tau**2,7
+heat_capacity,E1,5000,posterior mean,1,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,5000,posterior mean,1,c + c/tau,5
+heat_capacity,E1,5000,posterior mean,2,c*exp(tau) + c,6
+heat_capacity,E2,5000,posterior mean,2,c + c*log(tau)/tau,8
+heat_capacity,E1,5000,posterior mean,3,c*tau + c,5
+heat_capacity,E2,5000,posterior mean,3,c + c/tau**2,7
+heat_capacity,E1,5000,posterior mean,4,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,5000,posterior mean,4,c + c*exp(-tau)*log(tau),9
+heat_capacity,E1,5000,posterior mean,5,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,5000,posterior mean,5,c + c/tau**2,7
+heat_capacity,E1,5000,posterior mean,6,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,5000,posterior mean,6,c + c/tau,5
+heat_capacity,E1,5000,posterior mean,7,c*exp(tau) + c,6
+heat_capacity,E2,5000,posterior mean,7,c + c/tau,5
+heat_capacity,E1,5000,posterior mean,8,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,5000,posterior mean,8,c + c*log(tau)/tau,8
+heat_capacity,E1,5000,posterior mean,9,c + (x + log(tau))*(c*tau + c),12
+heat_capacity,E2,5000,posterior mean,9,c + c*log(tau)/tau,8
+heat_capacity,E1,5000,posterior draw,0,c*x*(c + tau) + c,9
+heat_capacity,E2,5000,posterior draw,0,c*log(tau) + c,4
+heat_capacity,E1,5000,posterior draw,1,c*x*(c - tau) + c,7
+heat_capacity,E2,5000,posterior draw,1,c*log(tau) + c,4
+heat_capacity,E1,5000,posterior draw,2,c*x*(c + tau) + c,7
+heat_capacity,E2,5000,posterior draw,2,c*log(tau) + c,2
+heat_capacity,E1,5000,posterior draw,3,c*tau + c,5
+heat_capacity,E2,5000,posterior draw,3,c*log(tau) + c,2
+heat_capacity,E1,5000,posterior draw,4,c*tau + c,5
+heat_capacity,E2,5000,posterior draw,4,c*log(tau) + c,4
+heat_capacity,E1,5000,posterior draw,5,c*tau + c,5
+heat_capacity,E2,5000,posterior draw,5,c + c/tau,5
+heat_capacity,E1,5000,posterior draw,6,c*exp(tau) + c,6
+heat_capacity,E2,5000,posterior draw,6,c + c/tau**3,9
+heat_capacity,E1,5000,posterior draw,7,c*log(tau) + c,2
+heat_capacity,E2,5000,posterior draw,7,c*log(tau) + c,2
+heat_capacity,E1,5000,posterior draw,8,c + c*x*(c - tau)/tau,9
+heat_capacity,E2,5000,posterior draw,8,c*log(tau) + c,2
+heat_capacity,E1,5000,posterior draw,9,c*tau + c,5
+heat_capacity,E2,5000,posterior draw,9,c + c/tau,5
